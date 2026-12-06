@@ -21,23 +21,23 @@ quản lý thực đơn, quản lý bàn, gọi món, thanh toán và thống k�
 
 | # | Chức năng | Thao tác kiểm thử | Kết quả mong đợi | Kết quả |
 |---|---|---|---|---|
-| 1 | Thực đơn | Thêm món “Bánh flan”, nhóm Khai vị, giá 20.000đ | Món được thêm vào thực đơn với mã kế tiếp. Với dữ liệu hiện tại, mã dự kiến là `M012`. | ☐ |
-| 2 | Thực đơn | Thử thêm món với giá `-5000`, sau đó thử nhập giá không phải số như `abc` | Hệ thống báo giá không hợp lệ; chương trình không dừng đột ngột. | ☐ |
-| 3 | Thực đơn và gọi món | Ngừng bán món `M004`, sau đó thử gọi món `M004` | Hệ thống báo món đã ngừng phục vụ và không thêm món vào hóa đơn. | ☐ |
-| 4 | Bàn | Mở hóa đơn cho bàn 1 | Hóa đơn được tạo; bàn 1 chuyển sang trạng thái đang phục vụ. | ☐ |
-| 5 | Bàn | Mở hóa đơn cho bàn 1 lần nữa khi bàn đang phục vụ | Hệ thống báo bàn đang phục vụ; không tạo hóa đơn thứ hai cho cùng bàn. | ☐ |
-| 6 | Bàn | Nhập số bàn `99` khi mở hoặc thao tác với bàn | Hệ thống báo số bàn không hợp lệ; chương trình vẫn tiếp tục chạy. | ☐ |
-| 7 | Bàn | Chuyển hóa đơn từ bàn 1 sang bàn 5, trong đó bàn 5 đang trống | Bàn 1 trở về trống; bàn 5 chuyển sang đang phục vụ và giữ hóa đơn đã chuyển. | ☐ |
-| 8 | Bàn và gọi món | Mở hóa đơn cho bàn 2 và bàn 5; thêm cùng một món vào cả hai hóa đơn; gộp bàn 2 vào bàn 5 | Số lượng món trùng được cộng dồn ở bàn 5; bàn 2 trở về trống. | ☐ |
-| 9 | Gọi món | Trên một hóa đơn đang mở, gọi `M004` số lượng 2 rồi gọi thêm `M004` số lượng 1 | Hóa đơn chỉ có một dòng `M004` với số lượng 3. | ☐ |
-| 10 | Gọi món | Bớt món trong hóa đơn cho đến khi số lượng còn 0 | Dòng món bị xóa khỏi hóa đơn; tổng tiền được tính lại. | ☐ |
-| 11 | Thanh toán | Tạo hóa đơn có tạm tính 145.000đ và áp dụng giảm giá 10% | Tiền giảm là 14.500đ; tổng thanh toán là 130.500đ. | ☐ |
-| 12 | Thanh toán | Nhập mức giảm giá 150% | Hệ thống báo mức giảm giá phải nằm trong khoảng 0–100%; hóa đơn không nhận mức giảm sai. | ☐ |
-| 13 | Thanh toán | Mở hóa đơn nhưng chưa gọi món, sau đó chọn thanh toán | Hệ thống báo không thể thanh toán hóa đơn chưa có món; hóa đơn chưa được ghi vào lịch sử. | ☐ |
-| 14 | Thanh toán | Tạo hóa đơn có món và thanh toán bình thường | Hóa đơn được in và lưu vào `data/orders.json`; bàn được trả về trạng thái trống. | ☐ |
-| 15 | Thống kê | Sau khi thanh toán, xem doanh thu của ngày thanh toán | Doanh thu trong ngày phản ánh đúng tổng tiền của các hóa đơn đã thanh toán trong ngày đó. | ☐ |
-| 16 | Thống kê | Xem danh sách món bán chạy sau khi đã có hóa đơn thanh toán | Các món được xếp theo số lượng đã bán từ cao xuống thấp. | ☐ |
-| 17 | Lưu trữ | Sau khi thanh toán, thoát chương trình, chạy lại và xem lịch sử hóa đơn | Hóa đơn đã thanh toán vẫn còn trong lịch sử và có thể tra cứu lại. | ☐ |
+| 1 | Thực đơn | Thêm món “Bánh flan”, nhóm Khai vị, giá 20.000đ | Món được thêm vào thực đơn với mã kế tiếp. Với dữ liệu hiện tại, mã dự kiến là `M012`. | v |
+| 2 | Thực đơn | Thử thêm món với giá `-5000`, sau đó thử nhập giá không phải số như `abc` | Hệ thống báo giá không hợp lệ; chương trình không dừng đột ngột. | v |
+| 3 | Thực đơn và gọi món | Ngừng bán món `M004`, sau đó thử gọi món `M004` | Hệ thống báo món đã ngừng phục vụ và không thêm món vào hóa đơn. | v |
+| 4 | Bàn | Mở hóa đơn cho bàn 1 | Hóa đơn được tạo; bàn 1 chuyển sang trạng thái đang phục vụ. | v |
+| 5 | Bàn | Mở hóa đơn cho bàn 1 lần nữa khi bàn đang phục vụ | Hệ thống báo bàn đang phục vụ; không tạo hóa đơn thứ hai cho cùng bàn. | v |
+| 6 | Bàn | Nhập số bàn `99` khi mở hoặc thao tác với bàn | Hệ thống báo số bàn không hợp lệ; chương trình vẫn tiếp tục chạy. | v |
+| 7 | Bàn | Chuyển hóa đơn từ bàn 1 sang bàn 5, trong đó bàn 5 đang trống | Bàn 1 trở về trống; bàn 5 chuyển sang đang phục vụ và giữ hóa đơn đã chuyển. | v |
+| 8 | Bàn và gọi món | Mở hóa đơn cho bàn 2 và bàn 5; thêm cùng một món vào cả hai hóa đơn; gộp bàn 2 vào bàn 5 | Số lượng món trùng được cộng dồn ở bàn 5; bàn 2 trở về trống. | v |
+| 9 | Gọi món | Trên một hóa đơn đang mở, gọi `M004` số lượng 2 rồi gọi thêm `M004` số lượng 1 | Hóa đơn chỉ có một dòng `M004` với số lượng 3. | v |
+| 10 | Gọi món | Bớt món trong hóa đơn cho đến khi số lượng còn 0 | Dòng món bị xóa khỏi hóa đơn; tổng tiền được tính lại. | v |
+| 11 | Thanh toán | Tạo hóa đơn có tạm tính 145.000đ và áp dụng giảm giá 10% | Tiền giảm là 14.500đ; tổng thanh toán là 130.500đ. | v |
+| 12 | Thanh toán | Nhập mức giảm giá 150% | Hệ thống báo mức giảm giá phải nằm trong khoảng 0–100%; hóa đơn không nhận mức giảm sai. | v |
+| 13 | Thanh toán | Mở hóa đơn nhưng chưa gọi món, sau đó chọn thanh toán | Hệ thống báo không thể thanh toán hóa đơn chưa có món; hóa đơn chưa được ghi vào lịch sử. | v |
+| 14 | Thanh toán | Tạo hóa đơn có món và thanh toán bình thường | Hóa đơn được in và lưu vào `data/orders.json`; bàn được trả về trạng thái trống. | v |
+| 15 | Thống kê | Sau khi thanh toán, xem doanh thu của ngày thanh toán | Doanh thu trong ngày phản ánh đúng tổng tiền của các hóa đơn đã thanh toán trong ngày đó. | v |
+| 16 | Thống kê | Xem danh sách món bán chạy sau khi đã có hóa đơn thanh toán | Các món được xếp theo số lượng đã bán từ cao xuống thấp. | v |
+| 17 | Lưu trữ | Sau khi thanh toán, thoát chương trình, chạy lại và xem lịch sử hóa đơn | Hóa đơn đã thanh toán vẫn còn trong lịch sử và có thể tra cứu lại. | v |
 
 ## 4. Ghi chú khi chạy
 
